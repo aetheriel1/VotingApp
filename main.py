@@ -3,7 +3,7 @@ from logic import Logic
 
 
 def main() -> None:
-    ''' opens voting app.'''
+    ''' opens the voting app.'''
     application = QApplication([])
     window = Logic()
     window.show()
@@ -12,3 +12,4 @@ def main() -> None:
 
 if __name__ == '__main__':
     main()
+

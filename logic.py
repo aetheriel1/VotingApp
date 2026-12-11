@@ -6,7 +6,7 @@ from gui import *
 
 class Logic(QMainWindow, Ui_MainWindow):
     def __init__(self) -> None:
-        '''sets up the voting app window and connects the submit button.'''
+        '''sets up  voting app window and connects the submit button.'''
         super().__init__()
         self.setupUi(self)
         self._votes_file = 'votes.csv'
